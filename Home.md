@@ -14,7 +14,7 @@ Plugins are small, safe extras on top of voice chat: polls, dice, pets, a music-
 | <img src="https://raw.githubusercontent.com/Mumcord/plugins/main/dice/assets/icon-128.png" alt="" width="64"> | [**Dice roller**](Dice-roller) | `/roll d20` or `2d6+3` with fair rolls that others can witness and verify. |
 | <img src="https://raw.githubusercontent.com/Mumcord/plugins/main/echolings/assets/icon-128.png" alt="" width="64"> | [**Echolings**](Echolings) | A little creature made of sound that grows while you hang out with friends. |
 | <img src="https://raw.githubusercontent.com/Mumcord/plugins/main/mumbot-music/assets/icon-128.png" alt="" width="64"> | [**Mumbot Music**](Mumbot-Music) | A remote for your mumbot music bot. |
-| | [**EVE Fit**](EVE-Fit) *(coming soon)* | Paste an EVE Online fitting in chat and everyone sees a ship card. |
+| <img src="https://raw.githubusercontent.com/Mumcord/plugins/main/eve-fit/assets/icon-128.png" alt="" width="64"> | [**EVE Fit**](EVE-Fit) | Paste an EVE Online fitting in chat and everyone sees a ship card. |
 
 ## New here?
 
@@ -22,5 +22,7 @@ Plugins are small, safe extras on top of voice chat: polls, dice, pets, a music-
 2. Read what [permissions](Permissions-explained) mean.
 3. See why plugins are [safe](Safety-and-signatures).
 4. Questions? Check the [FAQ](FAQ).
+
+Each plugin page has a `mumcord://plugins/<id>` link that opens the plugin in Mumcord's Browse tab.
 
 Want to build your own? See [For developers](For-developers).

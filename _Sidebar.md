@@ -11,7 +11,7 @@
 - [Dice roller](Dice-roller)
 - [Echolings](Echolings)
 - [Mumbot Music](Mumbot-Music)
-- [EVE Fit](EVE-Fit) (soon)
+- [EVE Fit](EVE-Fit)
 
 **Build**
 - [For developers](For-developers)

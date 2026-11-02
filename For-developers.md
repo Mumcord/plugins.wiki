@@ -5,20 +5,21 @@ Plugins are written in **Rust** and compiled to **WebAssembly** (component model
 ## Quick start
 
 ```sh
-cargo install mumcord-plugin   # available with 0.6.0
+cargo install mumcord-plugin
 mumcord-plugin new my-plugin
 cd my-plugin
 mumcord-plugin build
 mumcord-plugin test
 ```
 
-The `mumcord-plugin` tool creates a plugin from the template, builds it reproducibly, checks it, runs test scenarios against a mock host and serves a local registry. To try your plugin, switch on Developer mode in Settings > Plugins.
+The `mumcord-plugin` tool creates a plugin from the template, builds it reproducibly, checks it, runs test scenarios against a mock host and serves a local registry. To try your plugin, switch on Developer mode in Settings > Advanced and load it from the Developer tab in Settings > Plugins.
 
 ## Docs
 
 - [Getting started](https://mumcord.github.io/plugins/docs/getting-started/)
 - Detailed pages for the API, manifest, permissions, building, testing and publishing are in the [docs site](https://mumcord.github.io/plugins/docs/).
 - Source: [Mumcord/plugins](https://github.com/Mumcord/plugins)
+- Crates: [`mumcord-plugin`](https://crates.io/crates/mumcord-plugin) (command-line tool) and [`mumcord-plugin-sdk`](https://crates.io/crates/mumcord-plugin-sdk) (SDK)
 
 ## Publishing
 
